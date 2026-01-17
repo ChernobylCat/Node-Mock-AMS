@@ -1,0 +1,25 @@
+const person_name = [
+    "Ganden Dynastina",
+    "Daffa Nabil H",
+    "Baninaban",
+    "Rei",
+    "Jessie G. Ricks",
+    "Charles L. Lewis",
+    "Jae C. Coleman",
+    "Benny J. Reyes",
+    "Preston S. Murphy",
+    "Gloria E. Maxwell",
+    "Ralph M. Black",
+    "Gerald C. Frost",
+    "James E. Anderson",
+    "Pluto",
+    "Roy G. Junior",
+    "Pluto",
+    "Ryan C. Brown",
+    "Leon M. Vandegrift",
+    "Wendy J. Drew",
+    "Donald D. Cox",
+    "Darlene N. Norris",
+]
+
+module.exports = { person_name };
